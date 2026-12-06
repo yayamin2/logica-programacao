@@ -1,0 +1,5 @@
+print("1- acordar")
+print ("2- tomar banho")
+print("3- tomar café da manhã")
+print("4- escovar os dentes")
+print("5- ir para o trabalho")
