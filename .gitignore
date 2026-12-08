@@ -1,0 +1,8 @@
+.idea/
+*.iml
+*.iws
+*.ipr
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
